@@ -1,9 +1,9 @@
 {
   "meta": {
     "source": "ESPN API — club rosters by citizenship + event headshots",
-    "updatedAt": "2026-12-07T16:27:43.659Z",
+    "updatedAt": "2026-12-08T16:02:37.010Z",
     "totalTeams": 46,
-    "totalPlayers": 460,
+    "totalPlayers": 461,
     "playersWithRealPhoto": 0
   },
   "teams": {
@@ -400,8 +400,8 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/312757.png",
           "stats": {
-            "APP": 13,
-            "G": 4,
+            "APP": 14,
+            "G": 6,
             "A": 0,
             "SV": 0,
             "YC": 2
@@ -418,7 +418,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/376473.png",
           "stats": {
-            "APP": 13,
+            "APP": 14,
             "G": 4,
             "A": 0,
             "SV": 0,
@@ -1452,6 +1452,24 @@
           }
         },
         {
+          "id": "108482",
+          "name": "David de Gea",
+          "short": "D. de Gea",
+          "pos": "GK",
+          "posRaw": "G",
+          "age": 36,
+          "jersey": "43",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/108482.png",
+          "stats": {
+            "APP": 14,
+            "G": 0,
+            "A": 0,
+            "SV": 44,
+            "YC": 1
+          }
+        },
+        {
           "id": "196176",
           "name": "David Raya",
           "short": "D. Raya",
@@ -1466,24 +1484,6 @@
             "G": 0,
             "A": 0,
             "SV": 30,
-            "YC": 1
-          }
-        },
-        {
-          "id": "108482",
-          "name": "David de Gea",
-          "short": "D. de Gea",
-          "pos": "GK",
-          "posRaw": "G",
-          "age": 36,
-          "jersey": "43",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/108482.png",
-          "stats": {
-            "APP": 13,
-            "G": 0,
-            "A": 0,
-            "SV": 42,
             "YC": 1
           }
         },
@@ -1614,21 +1614,21 @@
           }
         },
         {
-          "id": "290044",
-          "name": "Miguel Gutiérrez",
-          "short": "M. Gutiérrez",
+          "id": "367861",
+          "name": "Álex Jiménez",
+          "short": "Á. Jiménez",
           "pos": "DEF",
           "posRaw": "D",
-          "age": 25,
-          "jersey": "3",
+          "age": 21,
+          "jersey": "20",
           "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/290044.png",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/367861.png",
           "stats": {
-            "APP": 12,
-            "G": 1,
-            "A": 4,
+            "APP": 13,
+            "G": 2,
+            "A": 3,
             "SV": 0,
-            "YC": 2
+            "YC": 1
           }
         },
         {
@@ -2990,7 +2990,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/139008.png",
           "stats": {
-            "APP": 9,
+            "APP": 10,
             "G": 1,
             "A": 0,
             "SV": 0,
@@ -3106,6 +3106,24 @@
           }
         },
         {
+          "id": "262591",
+          "name": "Pedro Gonçalves",
+          "short": "P. Gonçalves",
+          "pos": "MID",
+          "posRaw": "M",
+          "age": 28,
+          "jersey": "28",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/262591.png",
+          "stats": {
+            "APP": 11,
+            "G": 0,
+            "A": 2,
+            "SV": 0,
+            "YC": 1
+          }
+        },
+        {
           "id": "288897",
           "name": "Vitinha",
           "short": "Vitinha",
@@ -3121,24 +3139,6 @@
             "A": 1,
             "SV": 0,
             "YC": 2
-          }
-        },
-        {
-          "id": "262591",
-          "name": "Pedro Gonçalves",
-          "short": "P. Gonçalves",
-          "pos": "MID",
-          "posRaw": "M",
-          "age": 28,
-          "jersey": "28",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/262591.png",
-          "stats": {
-            "APP": 10,
-            "G": 0,
-            "A": 2,
-            "SV": 0,
-            "YC": 0
           }
         },
         {
@@ -4611,7 +4611,7 @@
           "short": "S. McTominay",
           "pos": "MID",
           "posRaw": "M",
-          "age": 29,
+          "age": 30,
           "jersey": "8",
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/255850.png",
@@ -5745,6 +5745,24 @@
           }
         },
         {
+          "id": "367743",
+          "name": "Alieu Njie",
+          "short": "A. Njie",
+          "pos": "FWD",
+          "posRaw": "F",
+          "age": 21,
+          "jersey": "25",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/367743.png",
+          "stats": {
+            "APP": 12,
+            "G": 3,
+            "A": 2,
+            "SV": 0,
+            "YC": 2
+          }
+        },
+        {
           "id": "258906",
           "name": "Viktor Gyökeres",
           "short": "V. Gyökeres",
@@ -5760,24 +5778,6 @@
             "A": 1,
             "SV": 0,
             "YC": 1
-          }
-        },
-        {
-          "id": "367743",
-          "name": "Alieu Njie",
-          "short": "A. Njie",
-          "pos": "FWD",
-          "posRaw": "F",
-          "age": 21,
-          "jersey": "25",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/367743.png",
-          "stats": {
-            "APP": 11,
-            "G": 3,
-            "A": 2,
-            "SV": 0,
-            "YC": 2
           }
         },
         {
@@ -7836,6 +7836,24 @@
           }
         },
         {
+          "id": "386989",
+          "name": "Christ Inao Oulaï",
+          "short": "C. Inao Oulaï",
+          "pos": "MID",
+          "posRaw": "M",
+          "age": 20,
+          "jersey": "42",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/386989.png",
+          "stats": {
+            "APP": 9,
+            "G": 1,
+            "A": 0,
+            "SV": 0,
+            "YC": 2
+          }
+        },
+        {
           "id": "194711",
           "name": "Franck Kessié",
           "short": "F. Kessié",
@@ -7848,24 +7866,6 @@
           "stats": {
             "APP": 8,
             "G": 3,
-            "A": 0,
-            "SV": 0,
-            "YC": 2
-          }
-        },
-        {
-          "id": "386989",
-          "name": "Christ Inao Oulaï",
-          "short": "C. Inao Oulaï",
-          "pos": "MID",
-          "posRaw": "M",
-          "age": 20,
-          "jersey": "42",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/386989.png",
-          "stats": {
-            "APP": 8,
-            "G": 0,
             "A": 0,
             "SV": 0,
             "YC": 2
@@ -8299,6 +8299,24 @@
             "A": 0,
             "SV": 0,
             "YC": 1
+          }
+        },
+        {
+          "id": "340645",
+          "name": "Malick Fofana",
+          "short": "M. Fofana",
+          "pos": "DEF",
+          "posRaw": "D",
+          "age": 26,
+          "jersey": "39",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/340645.png",
+          "stats": {
+            "APP": 6,
+            "G": 0,
+            "A": 0,
+            "SV": 0,
+            "YC": 0
           }
         },
         {
