@@ -1,9 +1,9 @@
 {
   "meta": {
     "source": "ESPN API — club rosters by citizenship + event headshots",
-    "updatedAt": "2026-12-18T10:52:20.951Z",
+    "updatedAt": "2026-12-19T10:23:05.981Z",
     "totalTeams": 46,
-    "totalPlayers": 461,
+    "totalPlayers": 460,
     "playersWithRealPhoto": 0
   },
   "teams": {
@@ -581,7 +581,7 @@
           "short": "G. Magalhães",
           "pos": "DEF",
           "posRaw": "D",
-          "age": 28,
+          "age": 29,
           "jersey": "6",
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/236322.png",
@@ -630,6 +630,24 @@
           }
         },
         {
+          "id": "334374",
+          "name": "Arthur",
+          "short": "Arthur",
+          "pos": "DEF",
+          "posRaw": "D",
+          "age": 23,
+          "jersey": "13",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/334374.png",
+          "stats": {
+            "APP": 12,
+            "G": 0,
+            "A": 0,
+            "SV": 0,
+            "YC": 2
+          }
+        },
+        {
           "id": "139008",
           "name": "Joao Victor",
           "short": "Joao Victor",
@@ -645,24 +663,6 @@
             "A": 0,
             "SV": 0,
             "YC": 1
-          }
-        },
-        {
-          "id": "334374",
-          "name": "Arthur",
-          "short": "Arthur",
-          "pos": "DEF",
-          "posRaw": "D",
-          "age": 23,
-          "jersey": "13",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/334374.png",
-          "stats": {
-            "APP": 11,
-            "G": 0,
-            "A": 0,
-            "SV": 0,
-            "YC": 2
           }
         },
         {
@@ -1908,6 +1908,24 @@
       "espnId": 3,
       "players": [
         {
+          "id": "122280",
+          "name": "Kevin Trapp",
+          "short": "K. Trapp",
+          "pos": "GK",
+          "posRaw": "G",
+          "age": 36,
+          "jersey": "29",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/122280.png",
+          "stats": {
+            "APP": 23,
+            "G": 0,
+            "A": 0,
+            "SV": 76,
+            "YC": 1
+          }
+        },
+        {
           "id": "153765",
           "name": "Bernd Leno",
           "short": "B. Leno",
@@ -1941,24 +1959,6 @@
             "A": 0,
             "SV": 48,
             "YC": 1
-          }
-        },
-        {
-          "id": "122273",
-          "name": "Tobias Sippel",
-          "short": "T. Sippel",
-          "pos": "GK",
-          "posRaw": "G",
-          "age": 38,
-          "jersey": "1",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/122273.png",
-          "stats": {
-            "APP": 11,
-            "G": 0,
-            "A": 0,
-            "SV": 41,
-            "YC": 0
           }
         },
         {
@@ -1998,24 +1998,6 @@
           }
         },
         {
-          "id": "122280",
-          "name": "Kevin Trapp",
-          "short": "K. Trapp",
-          "pos": "DEF",
-          "posRaw": "D",
-          "age": 34,
-          "jersey": "29",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/122280.png",
-          "stats": {
-            "APP": 23,
-            "G": 0,
-            "A": 0,
-            "SV": 76,
-            "YC": 1
-          }
-        },
-        {
           "id": "264245",
           "name": "Moritz Jenz",
           "short": "M. Jenz",
@@ -2052,6 +2034,24 @@
           }
         },
         {
+          "id": "275844",
+          "name": "Amos Pieper",
+          "short": "A. Pieper",
+          "pos": "DEF",
+          "posRaw": "D",
+          "age": 28,
+          "jersey": "5",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/275844.png",
+          "stats": {
+            "APP": 14,
+            "G": 0,
+            "A": 0,
+            "SV": 0,
+            "YC": 2
+          }
+        },
+        {
           "id": "303444",
           "name": "Malick Thiaw",
           "short": "M. Thiaw",
@@ -2070,24 +2070,6 @@
           }
         },
         {
-          "id": "275844",
-          "name": "Amos Pieper",
-          "short": "A. Pieper",
-          "pos": "DEF",
-          "posRaw": "D",
-          "age": 28,
-          "jersey": "5",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/275844.png",
-          "stats": {
-            "APP": 13,
-            "G": 0,
-            "A": 0,
-            "SV": 0,
-            "YC": 2
-          }
-        },
-        {
           "id": "208285",
           "name": "Robin Koch",
           "short": "R. Koch",
@@ -2103,6 +2085,24 @@
             "A": 2,
             "SV": 0,
             "YC": 2
+          }
+        },
+        {
+          "id": "220714",
+          "name": "Waldemar Anton",
+          "short": "W. Anton",
+          "pos": "DEF",
+          "posRaw": "D",
+          "age": 30,
+          "jersey": "3",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/220714.png",
+          "stats": {
+            "APP": 12,
+            "G": 0,
+            "A": 1,
+            "SV": 0,
+            "YC": 3
           }
         },
         {
@@ -2368,7 +2368,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/170257.png",
           "stats": {
-            "APP": 13,
+            "APP": 14,
             "G": 11,
             "A": 1,
             "SV": 0,
@@ -3299,7 +3299,7 @@
           "pos": "GK",
           "posRaw": "G",
           "age": 28,
-          "jersey": "12",
+          "jersey": "1",
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/228707.png",
           "stats": {
@@ -3519,7 +3519,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/261363.png",
           "stats": {
-            "APP": 13,
+            "APP": 14,
             "G": 2,
             "A": 1,
             "SV": 0,
@@ -4065,7 +4065,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/270389.png",
           "stats": {
-            "APP": 6,
+            "APP": 7,
             "G": 0,
             "A": 0,
             "SV": 0,
@@ -5168,7 +5168,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/305853.png",
           "stats": {
-            "APP": 11,
+            "APP": 12,
             "G": 2,
             "A": 6,
             "SV": 0,
@@ -6021,24 +6021,6 @@
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/104439.png",
           "stats": {
             "APP": 9,
-            "G": 0,
-            "A": 0,
-            "SV": 0,
-            "YC": 0
-          }
-        },
-        {
-          "id": "184757",
-          "name": "Jorge Castillo",
-          "short": "J. Castillo",
-          "pos": "DEF",
-          "posRaw": "D",
-          "age": 20,
-          "jersey": "46",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/184757.png",
-          "stats": {
-            "APP": 0,
             "G": 0,
             "A": 0,
             "SV": 0,
@@ -7877,7 +7859,7 @@
           "short": "F. Kessié",
           "pos": "MID",
           "posRaw": "M",
-          "age": 29,
+          "age": 30,
           "jersey": "19",
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/194711.png",
