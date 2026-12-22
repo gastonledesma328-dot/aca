@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "ESPN API — club rosters by citizenship + event headshots",
-    "updatedAt": "2026-12-21T12:26:30.710Z",
+    "updatedAt": "2026-12-22T12:14:24.757Z",
     "totalTeams": 46,
     "totalPlayers": 461,
     "playersWithRealPhoto": 0
@@ -22,10 +22,10 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/158626.png",
           "stats": {
-            "APP": 11,
+            "APP": 12,
             "G": 0,
             "A": 0,
-            "SV": 40,
+            "SV": 41,
             "YC": 1
           }
         },
@@ -336,19 +336,19 @@
           }
         },
         {
-          "id": "365160",
-          "name": "Mikel Amondarain",
-          "short": "M. Amondarain",
+          "id": "320760",
+          "name": "Valentín Barco",
+          "short": "V. Barco",
           "pos": "MID",
           "posRaw": "M",
-          "age": 21,
-          "jersey": "8",
+          "age": 22,
+          "jersey": "4",
           "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/365160.png",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/320760.png",
           "stats": {
             "APP": 7,
             "G": 0,
-            "A": 0,
+            "A": 1,
             "SV": 0,
             "YC": 2
           }
@@ -3179,6 +3179,24 @@
           }
         },
         {
+          "id": "256115",
+          "name": "Pedro Neto",
+          "short": "P. Neto",
+          "pos": "FWD",
+          "posRaw": "F",
+          "age": 26,
+          "jersey": "7",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/256115.png",
+          "stats": {
+            "APP": 16,
+            "G": 3,
+            "A": 5,
+            "SV": 0,
+            "YC": 4
+          }
+        },
+        {
           "id": "288896",
           "name": "Gonçalo Ramos",
           "short": "G. Ramos",
@@ -3194,24 +3212,6 @@
             "A": 2,
             "SV": 0,
             "YC": 3
-          }
-        },
-        {
-          "id": "256115",
-          "name": "Pedro Neto",
-          "short": "P. Neto",
-          "pos": "FWD",
-          "posRaw": "F",
-          "age": 26,
-          "jersey": "7",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/256115.png",
-          "stats": {
-            "APP": 15,
-            "G": 3,
-            "A": 5,
-            "SV": 0,
-            "YC": 4
           }
         },
         {
@@ -3983,6 +3983,24 @@
           }
         },
         {
+          "id": "308217",
+          "name": "Romeo Lavia",
+          "short": "R. Lavia",
+          "pos": "MID",
+          "posRaw": "M",
+          "age": 22,
+          "jersey": "45",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/308217.png",
+          "stats": {
+            "APP": 14,
+            "G": 1,
+            "A": 1,
+            "SV": 0,
+            "YC": 2
+          }
+        },
+        {
           "id": "134947",
           "name": "Kevin De Bruyne",
           "short": "K. De Bruyne",
@@ -3998,24 +4016,6 @@
             "A": 2,
             "SV": 0,
             "YC": 0
-          }
-        },
-        {
-          "id": "308217",
-          "name": "Romeo Lavia",
-          "short": "R. Lavia",
-          "pos": "MID",
-          "posRaw": "M",
-          "age": 22,
-          "jersey": "45",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/308217.png",
-          "stats": {
-            "APP": 13,
-            "G": 1,
-            "A": 1,
-            "SV": 0,
-            "YC": 2
           }
         },
         {
@@ -6338,7 +6338,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/289877.png",
           "stats": {
-            "APP": 11,
+            "APP": 12,
             "G": 1,
             "A": 1,
             "SV": 0,
