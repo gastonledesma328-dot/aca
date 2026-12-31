@@ -1,9 +1,9 @@
 {
   "meta": {
     "source": "ESPN API — club rosters by citizenship + event headshots",
-    "updatedAt": "2026-12-30T12:23:15.485Z",
+    "updatedAt": "2026-12-31T12:46:34.940Z",
     "totalTeams": 46,
-    "totalPlayers": 461,
+    "totalPlayers": 463,
     "playersWithRealPhoto": 0
   },
   "teams": {
@@ -22,10 +22,10 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/158626.png",
           "stats": {
-            "APP": 13,
+            "APP": 14,
             "G": 0,
             "A": 0,
-            "SV": 45,
+            "SV": 46,
             "YC": 1
           }
         },
@@ -220,11 +220,11 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/249299.png",
           "stats": {
-            "APP": 16,
-            "G": 2,
+            "APP": 17,
+            "G": 3,
             "A": 0,
             "SV": 0,
-            "YC": 5
+            "YC": 6
           }
         },
         {
@@ -496,10 +496,10 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/196876.png",
           "stats": {
-            "APP": 17,
+            "APP": 18,
             "G": 0,
             "A": 0,
-            "SV": 49,
+            "SV": 55,
             "YC": 2
           }
         },
@@ -586,7 +586,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/236322.png",
           "stats": {
-            "APP": 17,
+            "APP": 18,
             "G": 2,
             "A": 1,
             "SV": 0,
@@ -630,24 +630,6 @@
           }
         },
         {
-          "id": "139008",
-          "name": "Joao Victor",
-          "short": "Joao Victor",
-          "pos": "DEF",
-          "posRaw": "D",
-          "age": 31,
-          "jersey": "17",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/139008.png",
-          "stats": {
-            "APP": 12,
-            "G": 1,
-            "A": 0,
-            "SV": 0,
-            "YC": 1
-          }
-        },
-        {
           "id": "334374",
           "name": "Arthur",
           "short": "Arthur",
@@ -681,6 +663,24 @@
             "A": 0,
             "SV": 0,
             "YC": 4
+          }
+        },
+        {
+          "id": "316128",
+          "name": "Lucas Beraldo",
+          "short": "L. Beraldo",
+          "pos": "DEF",
+          "posRaw": "D",
+          "age": 23,
+          "jersey": "4",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/316128.png",
+          "stats": {
+            "APP": 10,
+            "G": 1,
+            "A": 0,
+            "SV": 0,
+            "YC": 1
           }
         },
         {
@@ -743,7 +743,7 @@
           "short": "Guly do Prado",
           "pos": "MID",
           "posRaw": "M",
-          "age": 44,
+          "age": 45,
           "jersey": "7",
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/36774.png",
@@ -784,7 +784,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/218522.png",
           "stats": {
-            "APP": 14,
+            "APP": 15,
             "G": 3,
             "A": 0,
             "SV": 0,
@@ -802,11 +802,11 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/314858.png",
           "stats": {
-            "APP": 12,
+            "APP": 13,
             "G": 0,
             "A": 0,
             "SV": 0,
-            "YC": 4
+            "YC": 5
           }
         },
         {
@@ -846,24 +846,6 @@
           }
         },
         {
-          "id": "259902",
-          "name": "Matheus Cunha",
-          "short": "M. Cunha",
-          "pos": "FWD",
-          "posRaw": "F",
-          "age": 27,
-          "jersey": "10",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/259902.png",
-          "stats": {
-            "APP": 15,
-            "G": 3,
-            "A": 2,
-            "SV": 0,
-            "YC": 0
-          }
-        },
-        {
           "id": "301525",
           "name": "Rodrigo Muniz",
           "short": "R. Muniz",
@@ -874,7 +856,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/301525.png",
           "stats": {
-            "APP": 15,
+            "APP": 16,
             "G": 4,
             "A": 1,
             "SV": 0,
@@ -892,11 +874,29 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/322654.png",
           "stats": {
-            "APP": 15,
+            "APP": 16,
             "G": 3,
             "A": 1,
             "SV": 0,
             "YC": 1
+          }
+        },
+        {
+          "id": "259902",
+          "name": "Matheus Cunha",
+          "short": "M. Cunha",
+          "pos": "FWD",
+          "posRaw": "F",
+          "age": 27,
+          "jersey": "10",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/259902.png",
+          "stats": {
+            "APP": 15,
+            "G": 3,
+            "A": 2,
+            "SV": 0,
+            "YC": 0
           }
         },
         {
@@ -1444,7 +1444,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/196176.png",
           "stats": {
-            "APP": 17,
+            "APP": 18,
             "G": 0,
             "A": 0,
             "SV": 36,
@@ -1560,6 +1560,24 @@
           }
         },
         {
+          "id": "300331",
+          "name": "Pep Chavarría",
+          "short": "P. Chavarría",
+          "pos": "DEF",
+          "posRaw": "D",
+          "age": 28,
+          "jersey": "29",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/300331.png",
+          "stats": {
+            "APP": 16,
+            "G": 0,
+            "A": 1,
+            "SV": 0,
+            "YC": 2
+          }
+        },
+        {
           "id": "128714",
           "name": "Eric García",
           "short": "E. García",
@@ -1593,24 +1611,6 @@
             "A": 1,
             "SV": 0,
             "YC": 3
-          }
-        },
-        {
-          "id": "300331",
-          "name": "Pep Chavarría",
-          "short": "P. Chavarría",
-          "pos": "DEF",
-          "posRaw": "D",
-          "age": 28,
-          "jersey": "29",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/300331.png",
-          "stats": {
-            "APP": 15,
-            "G": 0,
-            "A": 1,
-            "SV": 0,
-            "YC": 1
           }
         },
         {
@@ -1794,6 +1794,24 @@
           }
         },
         {
+          "id": "87297",
+          "name": "Gonzalo García",
+          "short": "G. García",
+          "pos": "FWD",
+          "posRaw": "F",
+          "age": 22,
+          "jersey": "7",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/87297.png",
+          "stats": {
+            "APP": 17,
+            "G": 1,
+            "A": 0,
+            "SV": 0,
+            "YC": 1
+          }
+        },
+        {
           "id": "296163",
           "name": "Raúl García",
           "short": "R. García",
@@ -1809,24 +1827,6 @@
             "A": 1,
             "SV": 0,
             "YC": 2
-          }
-        },
-        {
-          "id": "87297",
-          "name": "Gonzalo García",
-          "short": "G. García",
-          "pos": "FWD",
-          "posRaw": "F",
-          "age": 22,
-          "jersey": "7",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/87297.png",
-          "stats": {
-            "APP": 16,
-            "G": 1,
-            "A": 0,
-            "SV": 0,
-            "YC": 1
           }
         },
         {
@@ -1936,10 +1936,10 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/153765.png",
           "stats": {
-            "APP": 17,
+            "APP": 18,
             "G": 0,
             "A": 0,
-            "SV": 47,
+            "SV": 52,
             "YC": 1
           }
         },
@@ -2044,11 +2044,11 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/303444.png",
           "stats": {
-            "APP": 16,
+            "APP": 17,
             "G": 1,
-            "A": 1,
+            "A": 2,
             "SV": 0,
-            "YC": 1
+            "YC": 2
           }
         },
         {
@@ -2224,9 +2224,9 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/303748.png",
           "stats": {
-            "APP": 17,
-            "G": 3,
-            "A": 6,
+            "APP": 18,
+            "G": 4,
+            "A": 8,
             "SV": 0,
             "YC": 1
           }
@@ -2304,6 +2304,24 @@
           }
         },
         {
+          "id": "231182",
+          "name": "Kai Havertz",
+          "short": "K. Havertz",
+          "pos": "FWD",
+          "posRaw": "F",
+          "age": 27,
+          "jersey": "29",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/231182.png",
+          "stats": {
+            "APP": 18,
+            "G": 7,
+            "A": 2,
+            "SV": 0,
+            "YC": 1
+          }
+        },
+        {
           "id": "266659",
           "name": "Jessic Ngankam",
           "short": "J. Ngankam",
@@ -2337,24 +2355,6 @@
             "A": 4,
             "SV": 0,
             "YC": 2
-          }
-        },
-        {
-          "id": "231182",
-          "name": "Kai Havertz",
-          "short": "K. Havertz",
-          "pos": "FWD",
-          "posRaw": "F",
-          "age": 27,
-          "jersey": "29",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/231182.png",
-          "stats": {
-            "APP": 17,
-            "G": 7,
-            "A": 1,
-            "SV": 0,
-            "YC": 1
           }
         },
         {
@@ -2427,10 +2427,10 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/168746.png",
           "stats": {
-            "APP": 13,
+            "APP": 14,
             "G": 0,
             "A": 0,
-            "SV": 44,
+            "SV": 53,
             "YC": 3
           }
         },
@@ -2561,21 +2561,21 @@
           }
         },
         {
-          "id": "106139",
-          "name": "Lewis Hall",
-          "short": "L. Hall",
+          "id": "283086",
+          "name": "Leif Davis",
+          "short": "L. Davis",
           "pos": "DEF",
           "posRaw": "D",
-          "age": 22,
+          "age": 27,
           "jersey": "3",
           "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/106139.png",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/283086.png",
           "stats": {
-            "APP": 17,
-            "G": 1,
-            "A": 2,
+            "APP": 18,
+            "G": 3,
+            "A": 1,
             "SV": 0,
-            "YC": 2
+            "YC": 3
           }
         },
         {
@@ -2705,21 +2705,21 @@
           }
         },
         {
-          "id": "252389",
-          "name": "Kiernan Dewsbury-Hall",
-          "short": "K. Dewsbury-Hall",
+          "id": "243386",
+          "name": "Harvey Barnes",
+          "short": "H. Barnes",
           "pos": "MID",
           "posRaw": "M",
-          "age": 28,
-          "jersey": "8",
+          "age": 29,
+          "jersey": "11",
           "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/252389.png",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/243386.png",
           "stats": {
             "APP": 18,
-            "G": 4,
-            "A": 1,
+            "G": 10,
+            "A": 3,
             "SV": 0,
-            "YC": 2
+            "YC": 1
           }
         },
         {
@@ -2937,7 +2937,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/238902.png",
           "stats": {
-            "APP": 17,
+            "APP": 18,
             "G": 0,
             "A": 1,
             "SV": 0,
@@ -2978,6 +2978,24 @@
             "A": 3,
             "SV": 0,
             "YC": 3
+          }
+        },
+        {
+          "id": "139008",
+          "name": "João Mário",
+          "short": "João Mário",
+          "pos": "DEF",
+          "posRaw": "D",
+          "age": 26,
+          "jersey": "17",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/139008.png",
+          "stats": {
+            "APP": 12,
+            "G": 1,
+            "A": 0,
+            "SV": 0,
+            "YC": 1
           }
         },
         {
@@ -3045,8 +3063,8 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/124091.png",
           "stats": {
-            "APP": 16,
-            "G": 7,
+            "APP": 17,
+            "G": 8,
             "A": 5,
             "SV": 0,
             "YC": 4
@@ -3189,7 +3207,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/256115.png",
           "stats": {
-            "APP": 17,
+            "APP": 18,
             "G": 3,
             "A": 5,
             "SV": 0,
@@ -3285,10 +3303,10 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/301449.png",
           "stats": {
-            "APP": 17,
+            "APP": 18,
             "G": 0,
             "A": 0,
-            "SV": 43,
+            "SV": 45,
             "YC": 0
           }
         },
@@ -3411,7 +3429,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/190974.png",
           "stats": {
-            "APP": 12,
+            "APP": 13,
             "G": 1,
             "A": 0,
             "SV": 0,
@@ -3429,8 +3447,26 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/282716.png",
           "stats": {
-            "APP": 12,
+            "APP": 13,
             "G": 1,
+            "A": 0,
+            "SV": 0,
+            "YC": 3
+          }
+        },
+        {
+          "id": "281119",
+          "name": "Jeremie Frimpong",
+          "short": "J. Frimpong",
+          "pos": "DEF",
+          "posRaw": "D",
+          "age": 26,
+          "jersey": "30",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/281119.png",
+          "stats": {
+            "APP": 12,
+            "G": 0,
             "A": 0,
             "SV": 0,
             "YC": 2
@@ -3446,24 +3482,6 @@
           "jersey": "24",
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/213248.png",
-          "stats": {
-            "APP": 11,
-            "G": 0,
-            "A": 0,
-            "SV": 0,
-            "YC": 2
-          }
-        },
-        {
-          "id": "281119",
-          "name": "Jeremie Frimpong",
-          "short": "J. Frimpong",
-          "pos": "DEF",
-          "posRaw": "D",
-          "age": 26,
-          "jersey": "30",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/281119.png",
           "stats": {
             "APP": 11,
             "G": 0,
@@ -3563,6 +3581,24 @@
           }
         },
         {
+          "id": "246825",
+          "name": "Azor Matusiwa",
+          "short": "A. Matusiwa",
+          "pos": "MID",
+          "posRaw": "M",
+          "age": 28,
+          "jersey": "5",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/246825.png",
+          "stats": {
+            "APP": 9,
+            "G": 0,
+            "A": 1,
+            "SV": 0,
+            "YC": 0
+          }
+        },
+        {
           "id": "384372",
           "name": "Sean Steur",
           "short": "S. Steur",
@@ -3576,24 +3612,6 @@
             "APP": 9,
             "G": 0,
             "A": 0,
-            "SV": 0,
-            "YC": 0
-          }
-        },
-        {
-          "id": "246825",
-          "name": "Azor Matusiwa",
-          "short": "A. Matusiwa",
-          "pos": "MID",
-          "posRaw": "M",
-          "age": 28,
-          "jersey": "5",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/246825.png",
-          "stats": {
-            "APP": 8,
-            "G": 0,
-            "A": 1,
             "SV": 0,
             "YC": 0
           }
@@ -3681,7 +3699,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/276327.png",
           "stats": {
-            "APP": 13,
+            "APP": 14,
             "G": 1,
             "A": 0,
             "SV": 0,
@@ -3749,6 +3767,24 @@
       "espnId": 1,
       "players": [
         {
+          "id": "301425",
+          "name": "Senne Lammens",
+          "short": "S. Lammens",
+          "pos": "GK",
+          "posRaw": "G",
+          "age": 24,
+          "jersey": "1",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/301425.png",
+          "stats": {
+            "APP": 18,
+            "G": 0,
+            "A": 0,
+            "SV": 55,
+            "YC": 0
+          }
+        },
+        {
           "id": "134283",
           "name": "Thibaut Courtois",
           "short": "T. Courtois",
@@ -3763,24 +3799,6 @@
             "G": 0,
             "A": 0,
             "SV": 49,
-            "YC": 0
-          }
-        },
-        {
-          "id": "301425",
-          "name": "Senne Lammens",
-          "short": "S. Lammens",
-          "pos": "GK",
-          "posRaw": "G",
-          "age": 24,
-          "jersey": "1",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/301425.png",
-          "stats": {
-            "APP": 17,
-            "G": 0,
-            "A": 0,
-            "SV": 55,
             "YC": 0
           }
         },
@@ -3831,7 +3849,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/197163.png",
           "stats": {
-            "APP": 14,
+            "APP": 15,
             "G": 0,
             "A": 1,
             "SV": 0,
@@ -3957,11 +3975,29 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/193297.png",
           "stats": {
-            "APP": 16,
+            "APP": 17,
             "G": 2,
             "A": 1,
             "SV": 0,
             "YC": 1
+          }
+        },
+        {
+          "id": "308217",
+          "name": "Romeo Lavia",
+          "short": "R. Lavia",
+          "pos": "MID",
+          "posRaw": "M",
+          "age": 22,
+          "jersey": "45",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/308217.png",
+          "stats": {
+            "APP": 16,
+            "G": 1,
+            "A": 2,
+            "SV": 0,
+            "YC": 3
           }
         },
         {
@@ -3980,24 +4016,6 @@
             "A": 0,
             "SV": 0,
             "YC": 2
-          }
-        },
-        {
-          "id": "308217",
-          "name": "Romeo Lavia",
-          "short": "R. Lavia",
-          "pos": "MID",
-          "posRaw": "M",
-          "age": 22,
-          "jersey": "45",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/308217.png",
-          "stats": {
-            "APP": 15,
-            "G": 1,
-            "A": 1,
-            "SV": 0,
-            "YC": 3
           }
         },
         {
@@ -4191,7 +4209,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/359651.png",
           "stats": {
-            "APP": 10,
+            "APP": 11,
             "G": 3,
             "A": 0,
             "SV": 0,
@@ -4571,6 +4589,24 @@
           }
         },
         {
+          "id": "106139",
+          "name": "Lewis Hall",
+          "short": "L. Hall",
+          "pos": "MID",
+          "posRaw": "M",
+          "age": 27,
+          "jersey": "3",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/106139.png",
+          "stats": {
+            "APP": 18,
+            "G": 1,
+            "A": 2,
+            "SV": 0,
+            "YC": 2
+          }
+        },
+        {
           "id": "202429",
           "name": "Lewis Ferguson",
           "short": "L. Ferguson",
@@ -4625,6 +4661,24 @@
           }
         },
         {
+          "id": "140033",
+          "name": "Tom Cairney",
+          "short": "T. Cairney",
+          "pos": "MID",
+          "posRaw": "M",
+          "age": 35,
+          "jersey": "10",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/140033.png",
+          "stats": {
+            "APP": 11,
+            "G": 0,
+            "A": 0,
+            "SV": 0,
+            "YC": 1
+          }
+        },
+        {
           "id": "347009",
           "name": "Lennon Miller",
           "short": "L. Miller",
@@ -4643,21 +4697,21 @@
           }
         },
         {
-          "id": "140033",
-          "name": "Tom Cairney",
-          "short": "T. Cairney",
+          "id": "393138",
+          "name": "Tyler Fletcher",
+          "short": "T. Fletcher",
           "pos": "MID",
           "posRaw": "M",
-          "age": 35,
-          "jersey": "10",
+          "age": 19,
+          "jersey": "39",
           "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/140033.png",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/393138.png",
           "stats": {
-            "APP": 10,
+            "APP": 1,
             "G": 0,
             "A": 0,
             "SV": 0,
-            "YC": 1
+            "YC": 0
           }
         },
         {
@@ -4670,42 +4724,6 @@
           "jersey": "10",
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/119004.png",
-          "stats": {
-            "APP": 0,
-            "G": 0,
-            "A": 0,
-            "SV": 0,
-            "YC": 0
-          }
-        },
-        {
-          "id": "156085",
-          "name": "Robert Snodgrass",
-          "short": "R. Snodgrass",
-          "pos": "MID",
-          "posRaw": "M",
-          "age": 39,
-          "jersey": "23",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/156085.png",
-          "stats": {
-            "APP": 0,
-            "G": 0,
-            "A": 0,
-            "SV": 0,
-            "YC": 0
-          }
-        },
-        {
-          "id": "366750",
-          "name": "Ellis Clark",
-          "short": "E. Clark",
-          "pos": "MID",
-          "posRaw": "M",
-          "age": 19,
-          "jersey": "47",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/366750.png",
           "stats": {
             "APP": 0,
             "G": 0,
@@ -5006,7 +5024,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/313230.png",
           "stats": {
-            "APP": 14,
+            "APP": 15,
             "G": 0,
             "A": 0,
             "SV": 0,
@@ -5042,7 +5060,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/250543.png",
           "stats": {
-            "APP": 10,
+            "APP": 11,
             "G": 1,
             "A": 0,
             "SV": 0,
@@ -5300,7 +5318,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/203669.png",
           "stats": {
-            "APP": 17,
+            "APP": 18,
             "G": 5,
             "A": 2,
             "SV": 0,
@@ -5318,7 +5336,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/218998.png",
           "stats": {
-            "APP": 17,
+            "APP": 18,
             "G": 0,
             "A": 1,
             "SV": 0,
@@ -5602,6 +5620,24 @@
           }
         },
         {
+          "id": "336460",
+          "name": "Hugo Larsson",
+          "short": "H. Larsson",
+          "pos": "MID",
+          "posRaw": "M",
+          "age": 22,
+          "jersey": "15",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/336460.png",
+          "stats": {
+            "APP": 12,
+            "G": 1,
+            "A": 0,
+            "SV": 0,
+            "YC": 0
+          }
+        },
+        {
           "id": "303787",
           "name": "Sebastian Nanasi",
           "short": "S. Nanasi",
@@ -5617,24 +5653,6 @@
             "A": 3,
             "SV": 0,
             "YC": 1
-          }
-        },
-        {
-          "id": "336460",
-          "name": "Hugo Larsson",
-          "short": "H. Larsson",
-          "pos": "MID",
-          "posRaw": "M",
-          "age": 22,
-          "jersey": "15",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/336460.png",
-          "stats": {
-            "APP": 11,
-            "G": 1,
-            "A": 0,
-            "SV": 0,
-            "YC": 0
           }
         },
         {
@@ -5720,7 +5738,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/235662.png",
           "stats": {
-            "APP": 16,
+            "APP": 17,
             "G": 7,
             "A": 0,
             "SV": 0,
@@ -5738,11 +5756,29 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/258906.png",
           "stats": {
-            "APP": 13,
+            "APP": 14,
             "G": 0,
             "A": 1,
             "SV": 0,
             "YC": 1
+          }
+        },
+        {
+          "id": "296622",
+          "name": "Anthony Elanga",
+          "short": "A. Elanga",
+          "pos": "FWD",
+          "posRaw": "F",
+          "age": 24,
+          "jersey": "19",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/296622.png",
+          "stats": {
+            "APP": 13,
+            "G": 2,
+            "A": 1,
+            "SV": 0,
+            "YC": 2
           }
         },
         {
@@ -5759,24 +5795,6 @@
             "APP": 13,
             "G": 3,
             "A": 2,
-            "SV": 0,
-            "YC": 2
-          }
-        },
-        {
-          "id": "296622",
-          "name": "Anthony Elanga",
-          "short": "A. Elanga",
-          "pos": "FWD",
-          "posRaw": "F",
-          "age": 24,
-          "jersey": "19",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/296622.png",
-          "stats": {
-            "APP": 12,
-            "G": 2,
-            "A": 1,
             "SV": 0,
             "YC": 2
           }
@@ -5984,11 +6002,11 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/270821.png",
           "stats": {
-            "APP": 16,
+            "APP": 17,
             "G": 0,
             "A": 0,
             "SV": 0,
-            "YC": 5
+            "YC": 6
           }
         },
         {
@@ -6274,6 +6292,24 @@
       "espnId": 13,
       "players": [
         {
+          "id": "292062",
+          "name": "Piero Hincapié",
+          "short": "P. Hincapié",
+          "pos": "DEF",
+          "posRaw": "D",
+          "age": 24,
+          "jersey": "5",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/292062.png",
+          "stats": {
+            "APP": 12,
+            "G": 2,
+            "A": 0,
+            "SV": 0,
+            "YC": 0
+          }
+        },
+        {
           "id": "214689",
           "name": "Pervis Estupiñán",
           "short": "P. Estupiñán",
@@ -6310,24 +6346,6 @@
           }
         },
         {
-          "id": "292062",
-          "name": "Piero Hincapié",
-          "short": "P. Hincapié",
-          "pos": "DEF",
-          "posRaw": "D",
-          "age": 24,
-          "jersey": "5",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/292062.png",
-          "stats": {
-            "APP": 11,
-            "G": 1,
-            "A": 0,
-            "SV": 0,
-            "YC": 0
-          }
-        },
-        {
           "id": "297385",
           "name": "Jhoanner Chavez",
           "short": "J. Chavez",
@@ -6356,11 +6374,11 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/289877.png",
           "stats": {
-            "APP": 13,
-            "G": 1,
+            "APP": 14,
+            "G": 3,
             "A": 1,
             "SV": 0,
-            "YC": 3
+            "YC": 4
           }
         },
         {
@@ -6434,7 +6452,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/20975.png",
           "stats": {
-            "APP": 17,
+            "APP": 18,
             "G": 2,
             "A": 3,
             "SV": 0,
@@ -6606,7 +6624,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/265915.png",
           "stats": {
-            "APP": 14,
+            "APP": 15,
             "G": 3,
             "A": 0,
             "SV": 0,
@@ -6653,7 +6671,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/230963.png",
           "stats": {
-            "APP": 17,
+            "APP": 18,
             "G": 0,
             "A": 0,
             "SV": 0,
@@ -6702,7 +6720,7 @@
           "short": "Z. El Ouahdi",
           "pos": "DEF",
           "posRaw": "D",
-          "age": 24,
+          "age": 25,
           "jersey": "7",
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/325024.png",
@@ -6743,7 +6761,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/239350.png",
           "stats": {
-            "APP": 9,
+            "APP": 10,
             "G": 0,
             "A": 1,
             "SV": 0,
@@ -7651,6 +7669,24 @@
           }
         },
         {
+          "id": "318680",
+          "name": "Fatawu Issahaku",
+          "short": "F. Issahaku",
+          "pos": "FWD",
+          "posRaw": "F",
+          "age": 22,
+          "jersey": "7",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/318680.png",
+          "stats": {
+            "APP": 17,
+            "G": 0,
+            "A": 1,
+            "SV": 0,
+            "YC": 4
+          }
+        },
+        {
           "id": "326183",
           "name": "Augustine Boakye",
           "short": "A. Boakye",
@@ -7666,24 +7702,6 @@
             "A": 0,
             "SV": 0,
             "YC": 5
-          }
-        },
-        {
-          "id": "318680",
-          "name": "Fatawu Issahaku",
-          "short": "F. Issahaku",
-          "pos": "FWD",
-          "posRaw": "F",
-          "age": 22,
-          "jersey": "7",
-          "club": "",
-          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/318680.png",
-          "stats": {
-            "APP": 16,
-            "G": 0,
-            "A": 1,
-            "SV": 0,
-            "YC": 3
           }
         },
         {
@@ -7955,11 +7973,11 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/291630.png",
           "stats": {
-            "APP": 8,
+            "APP": 9,
             "G": 0,
             "A": 0,
             "SV": 0,
-            "YC": 0
+            "YC": 1
           }
         },
         {
@@ -7991,11 +8009,11 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/417825.png",
           "stats": {
-            "APP": 3,
+            "APP": 4,
             "G": 0,
             "A": 0,
             "SV": 0,
-            "YC": 0
+            "YC": 1
           }
         }
       ]
@@ -8321,6 +8339,24 @@
           }
         },
         {
+          "id": "340645",
+          "name": "Malick Fofana",
+          "short": "M. Fofana",
+          "pos": "DEF",
+          "posRaw": "D",
+          "age": 26,
+          "jersey": "39",
+          "club": "",
+          "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/340645.png",
+          "stats": {
+            "APP": 7,
+            "G": 0,
+            "A": 0,
+            "SV": 0,
+            "YC": 0
+          }
+        },
+        {
           "id": "219627",
           "name": "Ritsu Doan",
           "short": "R. Doan",
@@ -8385,7 +8421,7 @@
           "club": "",
           "photo": "https://a.espncdn.com/i/headshots/soccer/players/full/286347.png",
           "stats": {
-            "APP": 14,
+            "APP": 15,
             "G": 1,
             "A": 0,
             "SV": 0,
